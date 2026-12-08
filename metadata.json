@@ -1,0 +1,6 @@
+{
+  "name": "Il Giardino di Epicuro",
+  "description": "Un percorso interattivo e poetico dentro il Giardino di Atene per esplorare la filosofia di Epicuro tra sensi, atomi, desideri, amicizia e manufatti dal vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
